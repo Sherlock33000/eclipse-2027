@@ -1,0 +1,620 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eclipse-2027//sky calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Céu 2027
+BEGIN:VEVENT
+UID:pt-20270103-0@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Vênus na máxima elongação
+DESCRIPTION:Bom momento para vê-lo ao amanhecer\, a leste.\nCalendário 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-astron
+ omico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270103-1@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Chuva de meteoros: Quadrântidas
+DESCRIPTION:Noite de 3 para 4 de janeiro\; quase sem Lua: ótimas condiç
+ ões.\nCalendário completo: https://sherlock33000.github.io/eclipse-202
+ 7/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270107-2@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270107T202500Z
+DTEND:20270107T205500Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270122-3@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270122T121700Z
+DTEND:20270122T124700Z
+SUMMARY:Lua cheia · Lua do Lobo
+DESCRIPTION:A lua cheia mais próxima da Terra no ano.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270203-4@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Mercúrio na máxima elongação
+DESCRIPTION:Bom momento para vê-lo ao anoitecer\, a oeste.\nCalendário 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-astron
+ omico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270206-5@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270206T155600Z
+DTEND:20270206T162600Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270206-6@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270206T155900Z
+DTEND:20270206T162900Z
+SUMMARY:Eclipse solar anular
+DESCRIPTION:Anel de fogo no Chile\, na Argentina\, no Uruguai e no extrem
+ o sul do Brasil\, depois na África Ocidental. Parcial forte em boa part
+ e do Brasil (cerca de 78 % do Sol em São Paulo).\nCalendário completo:
+  https://sherlock33000.github.io/eclipse-2027/calendario-astronomico-202
+ 7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270210-7@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Júpiter em oposição
+DESCRIPTION:No melhor momento\, visível a noite toda a olho nu.\nCalend
+ ário completo: https://sherlock33000.github.io/eclipse-2027/calendario-
+ astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270219-8@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Marte em oposição
+DESCRIPTION:No melhor momento\, visível a noite toda a olho nu.\nCalend
+ ário completo: https://sherlock33000.github.io/eclipse-2027/calendario-
+ astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270220-9@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270220T231200Z
+DTEND:20270220T234200Z
+SUMMARY:Eclipse lunar penumbral
+DESCRIPTION:A Lua escurece muito pouco. Visível do Brasil.\nCalendário 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-astron
+ omico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270220-10@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270220T232400Z
+DTEND:20270220T235400Z
+SUMMARY:Lua cheia · Lua de Neve
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270308-11@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270308T093000Z
+DTEND:20270308T100000Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270317-12@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Mercúrio na máxima elongação
+DESCRIPTION:Bom momento para vê-lo ao amanhecer\, a leste.\nCalendário 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-astron
+ omico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270320-13@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270320T202400Z
+DTEND:20270320T205400Z
+SUMMARY:Equinócio de março
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270322-14@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270322T104400Z
+DTEND:20270322T111400Z
+SUMMARY:Lua cheia · Lua da Minhoca
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270406-15@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270406T235100Z
+DTEND:20270407T002100Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270420-16@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270420T222700Z
+DTEND:20270420T225700Z
+SUMMARY:Lua cheia · Lua Rosa
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270422-17@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Chuva de meteoros: Líridas
+DESCRIPTION:Noite de 22 para 23 de abril\; Lua muito brilhante: condiçõ
+ es ruins.\nCalendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270506-18@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Chuva de meteoros: Eta Aquáridas
+DESCRIPTION:Madrugada de 6 de maio\; quase sem Lua: ótimas condições.\
+ nCalendário completo: https://sherlock33000.github.io/eclipse-2027/cale
+ ndario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270506-19@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270506T105900Z
+DTEND:20270506T112900Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270507-20@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Vênus e Saturno lado a lado
+DESCRIPTION:Ao amanhecer de 7 e 8 de maio\, bem baixos a leste: a apenas 
+ 0\,6° um do outro.\nCalendário completo: https://sherlock33000.github.
+ io/eclipse-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270520-21@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270520T105900Z
+DTEND:20270520T112900Z
+SUMMARY:Lua cheia · Lua das Flores
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270528-22@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Mercúrio na máxima elongação
+DESCRIPTION:Bom momento para vê-lo ao anoitecer\, a oeste.\nCalendário 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-astron
+ omico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270604-23@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270604T194000Z
+DTEND:20270604T201000Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270618-24@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270619T004500Z
+DTEND:20270619T011500Z
+SUMMARY:Lua cheia · Lua de Morango
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270621-25@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270621T141000Z
+DTEND:20270621T144000Z
+SUMMARY:Solstício de junho
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270704-26@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270704T030200Z
+DTEND:20270704T033200Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270715-27@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Mercúrio na máxima elongação
+DESCRIPTION:Bom momento para vê-lo ao amanhecer\, a leste.\nCalendário 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-astron
+ omico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270718-28@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270718T154500Z
+DTEND:20270718T161500Z
+SUMMARY:Lua cheia · Lua dos Cervos
+DESCRIPTION:A lua cheia mais distante do ano.\nCalendário completo: http
+ s://sherlock33000.github.io/eclipse-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270718-29@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270718T160200Z
+DTEND:20270718T163200Z
+SUMMARY:Eclipse lunar penumbral (mínimo)
+DESCRIPTION:A Lua mal toca a penumbra: nada se nota.\nCalendário complet
+ o: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico-2
+ 027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270730-30@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Chuva de meteoros: Delta Aquáridas do Sul
+DESCRIPTION:Noite de 30 para 31 de julho\; quase sem Lua: ótimas condiç
+ ões.\nCalendário completo: https://sherlock33000.github.io/eclipse-202
+ 7/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270802-31@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270802T100500Z
+DTEND:20270802T103500Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270802-32@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270802T100600Z
+DTEND:20270802T103600Z
+SUMMARY:Eclipse solar total
+DESCRIPTION:Total no sul da Espanha e no norte da África\; parcial em Po
+ rtugal. Não é visível do Brasil.\nCalendário completo: https://sherl
+ ock33000.github.io/eclipse-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270812-33@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Chuva de meteoros: Perseidas
+DESCRIPTION:Noite de 12 para 13 de agosto\; a Lua atrapalha no começo: m
+ elhor depois que ela se puser.\nCalendário completo: https://sherlock33
+ 000.github.io/eclipse-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270817-34@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270817T071300Z
+DTEND:20270817T074300Z
+SUMMARY:Eclipse lunar penumbral
+DESCRIPTION:Visível do Brasil.\nCalendário completo: https://sherlock33
+ 000.github.io/eclipse-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270817-35@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270817T072900Z
+DTEND:20270817T075900Z
+SUMMARY:Lua cheia · Lua do Esturjão
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270831-36@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270831T174100Z
+DTEND:20270831T181100Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270915-37@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270915T230400Z
+DTEND:20270915T233400Z
+SUMMARY:Lua cheia · Lua da Colheita
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270923-38@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270923T060100Z
+DTEND:20270923T063100Z
+SUMMARY:Equinócio de setembro
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270924-39@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Mercúrio na máxima elongação
+DESCRIPTION:Bom momento para vê-lo ao anoitecer\, a oeste.\nCalendário 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-astron
+ omico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270928-40@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Netuno em oposição
+DESCRIPTION:Visível a noite toda com telescópio.\nCalendário completo:
+  https://sherlock33000.github.io/eclipse-2027/calendario-astronomico-202
+ 7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20270929-41@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270930T023600Z
+DTEND:20270930T030600Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271015-42@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271015T134700Z
+DTEND:20271015T141700Z
+SUMMARY:Lua cheia · Lua do Caçador
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271017-43@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Saturno em oposição
+DESCRIPTION:No melhor momento\, visível a noite toda a olho nu.\nCalend
+ ário completo: https://sherlock33000.github.io/eclipse-2027/calendario-
+ astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271021-44@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Chuva de meteoros: Oriônidas
+DESCRIPTION:Noite de 21 para 22 de outubro\; a Lua nasce durante a noite 
+ e atrapalha depois.\nCalendário completo: https://sherlock33000.github.
+ io/eclipse-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271029-45@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271029T133700Z
+DTEND:20271029T140700Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271104-46@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Mercúrio na máxima elongação
+DESCRIPTION:Bom momento para vê-lo ao amanhecer\, a leste.\nCalendário 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-astron
+ omico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271114-47@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271114T032600Z
+DTEND:20271114T035600Z
+SUMMARY:Lua cheia · Lua do Castor
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271117-48@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Chuva de meteoros: Leônidas
+DESCRIPTION:Noite de 17 para 18 de novembro\; Lua muito brilhante: condi
+ ções ruins.\nCalendário completo: https://sherlock33000.github.io/ecl
+ ipse-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271124-49@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Vênus passa rente a Marte
+DESCRIPTION:Nos fins de tarde de 24 e 25 de novembro\, ao anoitecer a oes
+ te: a cerca de 0\,3°.\nCalendário completo: https://sherlock33000.gith
+ ub.io/eclipse-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271128-50@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271128T032400Z
+DTEND:20271128T035400Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271130-51@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Urano em oposição
+DESCRIPTION:Visível a noite toda com binóculos.\nCalendário completo: 
+ https://sherlock33000.github.io/eclipse-2027/calendario-astronomico-2027
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271213-52@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271213T160900Z
+DTEND:20271213T163900Z
+SUMMARY:Lua cheia · Lua Fria
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271214-53@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Chuva de meteoros: Geminídeas
+DESCRIPTION:Noites de 13 a 15 de dezembro\; Lua muito brilhante: condiç
+ ões ruins.\nCalendário completo: https://sherlock33000.github.io/eclip
+ se-2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271221-54@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271222T024200Z
+DTEND:20271222T031200Z
+SUMMARY:Solstício de dezembro
+DESCRIPTION:Calendário completo: https://sherlock33000.github.io/eclipse
+ -2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271222-55@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Chuva de meteoros: Ursídeas
+DESCRIPTION:Noite de 22 para 23 de dezembro\; quase sem Lua: ótimas cond
+ ições.\nCalendário completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-astronomico-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-20271227-56@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271227T201200Z
+DTEND:20271227T204200Z
+SUMMARY:Lua nova
+DESCRIPTION:Céu escuro: bom momento para as estrelas.\nCalendário compl
+ eto: https://sherlock33000.github.io/eclipse-2027/calendario-astronomico
+ -2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
