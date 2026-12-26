@@ -1,0 +1,85 @@
+@font-face{font-family:AS;font-weight:400;font-display:swap;src:url(as-400.woff2) format("woff2")}
+@font-face{font-family:AS;font-weight:800;font-display:swap;src:url(as-800.woff2) format("woff2")}
+:root{--noche:#0c1233;--tinta:#1b2350;--gris:#525a80;--cal:#f3f6fb;--azulejo:#2150b8;--sol:#ffc94d;--raya:#cfd8ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cal);color:var(--tinta);font:400 1.1875rem/1.5 AS,"Trebuchet MS",sans-serif;-webkit-text-size-adjust:100%}
+h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:1.75rem}
+p{margin:0;max-width:62ch}
+a{color:var(--azulejo);text-underline-offset:.15em}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+main :focus-visible,footer :focus-visible{outline-color:var(--azulejo)}
+.wrap{width:min(100% - 2.5rem,62rem);margin-inline:auto}
+
+.cielo{position:relative;color:#fff;background:var(--noche);overflow:hidden}
+.cielo canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cielo .wrap{position:relative;display:flex;flex-direction:column;min-height:min(100svh,50rem);padding-block:1.5rem 1.25rem}
+h1{font-size:clamp(1.95rem,6vw,3.25rem);max-width:19ch}
+.busca{position:relative;margin-top:1.1rem;max-width:30rem;z-index:3}
+.busca input{width:100%;height:3.5rem;padding:0 1.1rem;border:0;border-radius:.5rem;background:#fff;color:var(--tinta);font-size:1.25rem}
+.busca input::placeholder{color:#656d90;opacity:1}
+.lista{position:absolute;inset:3.75rem 0 auto;margin:0;padding:.3rem;list-style:none;background:#fff;color:var(--tinta);border-radius:.5rem;box-shadow:0 14px 40px #0c123366;max-height:20rem;overflow:auto}
+.lista[hidden]{display:none}
+.lista li{padding:.55rem .8rem;border-radius:.3rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.lista li small{color:var(--gris);font-size:1rem;text-align:right}
+.lista li[aria-selected=true]{background:#e2eafa}
+.lista .nada{cursor:default;display:block}
+.gps{background:none;border:0;padding:.65rem 0;min-height:2.75rem;color:#fff;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;text-align:left}
+.hueco{flex:1;min-height:15rem}
+.dicho{font-size:clamp(1.4rem,4.4vw,2.05rem);line-height:1.18;font-weight:800;max-width:26ch;text-wrap:balance}
+.reloj{display:flex;align-items:center;gap:.9rem;margin-top:.9rem}
+.play{flex:none;width:3rem;height:3rem;border-radius:50%;border:0;background:#fff;color:var(--noche);cursor:pointer;display:grid;place-items:center}
+.play svg{width:1.2rem;height:1.2rem;fill:currentColor}
+.reloj label{flex:1;display:block}
+.reloj output{display:flex;justify-content:space-between;gap:1rem;font-variant-numeric:tabular-nums lining-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2rem;margin:0;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:.3rem;border-radius:1rem;background:#ffffff80}
+input[type=range]::-moz-range-track{height:.3rem;border-radius:1rem;background:#ffffff80}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:1.5rem;height:1.5rem;margin-top:-.6rem;border-radius:50%;background:var(--sol);border:0}
+input[type=range]::-moz-range-thumb{width:1.5rem;height:1.5rem;border-radius:50%;background:var(--sol);border:0}
+.apagado .reloj{visibility:hidden}
+
+main{padding-block:2.5rem 3rem;display:grid;grid-template-columns:minmax(0,1fr);gap:3.5rem}
+.detalle{display:grid;gap:2rem 3.5rem}
+.horas{margin:.9rem 0 0;padding:0}
+.horas div{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--raya)}
+.horas dt{color:var(--gris)}
+.horas dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums lining-nums;text-align:right}
+.horas .fuerte dt{color:var(--tinta);font-weight:800}
+.zona{color:var(--gris);margin-top:.7rem;font-size:1.0625rem}
+.cerca p+p{margin-top:.8rem}
+.cerca h2{margin-bottom:.9rem}
+.boton{display:inline-flex;align-items:center;min-height:3rem;padding:.4rem 1.3rem;border:0;border-radius:.5rem;background:var(--azulejo);color:#fff;font-weight:800;text-decoration:none;cursor:pointer;margin-top:1.3rem}
+.boton:hover{background:#173f98}
+.enlace{background:none;border:0;padding:0;color:var(--azulejo);font-weight:800;text-decoration:underline;text-underline-offset:.15em;cursor:pointer;text-align:left}
+.gafas{background:var(--sol);color:var(--noche);padding:1.6rem max(1.4rem,3vw);border-radius:.5rem}
+.gafas p{margin-top:.6rem}
+.mapa svg{display:block;width:100%;height:auto;margin-top:1.1rem;border-radius:.5rem;background:#bcd2ee;cursor:crosshair;touch-action:manipulation}
+.mapa p{margin-top:.6rem}
+.mapa text{font:400 15px AS,sans-serif;fill:var(--tinta)}
+.mapa .curva{font-weight:800;fill:var(--azulejo);paint-order:stroke;stroke:#fff;stroke-width:4px}
+.tabla{overflow-x:auto;margin-top:1rem}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums lining-nums}
+th,td{text-align:left;padding:.45rem .8rem .45rem 0;border-bottom:1px solid var(--raya)}
+th:not(:first-child),td:not(:first-child){text-align:right;padding-right:0;padding-left:.8rem;white-space:nowrap}
+thead th{color:var(--gris);font-weight:400}
+tbody th{font-weight:400}
+tr.t td,tr.t th{font-weight:800}
+.canal{border-top:3px solid var(--tinta);padding-top:1.5rem}
+.canal p{margin-top:.6rem}
+.acciones{display:flex;flex-wrap:wrap;gap:0 1rem}
+footer{background:var(--noche);color:#dfe6f7;padding-block:2rem;font-size:1.0625rem}
+footer p+p{margin-top:.7rem}footer a{color:#fff}
+@media(min-width:52rem){
+ .detalle{grid-template-columns:1fr 1fr}
+ .cielo .wrap{min-height:min(100svh,46rem);padding-block:2.5rem 1.75rem}
+ .hueco{min-height:0}
+ h2{font-size:2.1rem}
+}
+@media(max-width:35rem){th:not(:first-child),td:not(:first-child){padding-left:.5rem}table{font-size:1.0625rem}.dur{display:block}.mapa text{font-size:24px}.mapa .menor{display:none}}
+.cielo .wrap{min-height:0;padding-block:1.25rem 2rem}
+nav{display:flex;gap:1.5rem;margin-bottom:1.5rem}nav a{color:#fff;padding:.5rem 0}
+.cab{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem}
+.cab>div{flex:1 1 20rem}.cielo .dicho{margin-top:1rem}.sol{width:min(15rem,60vw);margin-inline:auto}
+main section>p{margin-top:.7rem}.acciones{gap:0 1rem}
