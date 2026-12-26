@@ -160,7 +160,7 @@ footer p+p{margin-top:.7rem}footer a{color:#fff}
 const ENLACES={
   youtube:'https://www.youtube.com/@miraarribaes?sub_confirmation=1',
   boletin:'',   // inscripción al boletín en español
-  guia:'',      // guía del eclipse a la venta
+  guia:'https://levelesyeux.gumroad.com/l/eclipse2027', // guía del eclipse, 5,90 €
   ficha:'https://levelesyeux.gumroad.com/l/iguun',       // ficha gratuita
   calendario:'https://levelesyeux.gumroad.com/l/rvfmej'  // calendario lunar, 4,90 €
 };
@@ -11689,7 +11689,7 @@ $('mapa').onclick=e=>{const s=$('mapa'),r=s.getBoundingClientRect(),v=s.viewBox.
 document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{elegir(L.find(c=>c.es&&c.n===b.dataset.c),{url:1});scrollTo({top:0,behavior:calma()?'auto':'smooth'})});
 $('compartir').onclick=async()=>{const b=$('compartir'),t=$('dicho').textContent+' Eclipse del 2 de agosto de 2027. Mira tu ciudad:',u=P.punto?location.href.split('?')[0]:url();
   try{if(navigator.share){await navigator.share({text:t,url:u});return}await navigator.clipboard.writeText(t+' '+u);b.textContent='Copiado'}catch(e){if(e.name==='AbortError')return;b.textContent='No se pudo copiar'}setTimeout(()=>b.textContent='Compartir este resultado',2500)};
-$('acciones').innerHTML=[['guia','Conseguir la guía del eclipse'],['boletin','Recibir el boletín'],['youtube','Suscribirme en YouTube'],['ficha','Descargar la ficha gratis'],['calendario','Calendario lunar 2027, 4,90 €']].filter(([k])=>ENLACES[k]).map(([k,t])=>`<a class="boton" href="${ENLACES[k]}" target="_blank" rel="noopener">${t}</a>`).join('');
+$('acciones').innerHTML=[['guia','Guía del eclipse en PDF, 5,90 €'],['boletin','Recibir el boletín'],['youtube','Suscribirme en YouTube'],['ficha','Descargar la ficha gratis'],['calendario','Calendario lunar 2027, 4,90 €']].filter(([k])=>ENLACES[k]).map(([k,t])=>`<a class="boton" href="${ENLACES[k]}" target="_blank" rel="noopener">${t}</a>`).join('');
 
 // Inicio: ?ciudad=Sevilla, ?ciudad=36.01,-5.60 o Cádiz
 (()=>{const v=new URLSearchParams(location.search).get('ciudad')||'',m=v.match(/^(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)$/);
