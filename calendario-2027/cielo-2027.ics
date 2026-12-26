@@ -1,0 +1,604 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eclipse-2027//sky calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cielo 2027 · Mira Arriba
+BEGIN:VEVENT
+UID:es-20270103-0@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Venus en máxima elongación
+DESCRIPTION:Buen momento para verlo al amanecer\, hacia el este.\nCalenda
+ rio completo: https://sherlock33000.github.io/eclipse-2027/calendario-20
+ 27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270103-1@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Lluvia de estrellas: Cuadrántidas
+DESCRIPTION:Noche del 3 al 4 de enero\; casi sin Luna: muy buenas condici
+ ones.\nCalendario completo: https://sherlock33000.github.io/eclipse-2027
+ /calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270107-2@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270107T202500Z
+DTEND:20270107T205500Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270122-3@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270122T121700Z
+DTEND:20270122T124700Z
+SUMMARY:Luna llena · Luna del Lobo
+DESCRIPTION:La luna llena más cercana a la Tierra del año.\nCalendario 
+ completo: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270203-4@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Mercurio en máxima elongación
+DESCRIPTION:Buen momento para verlo al atardecer\, hacia el oeste.\nCalen
+ dario completo: https://sherlock33000.github.io/eclipse-2027/calendario-
+ 2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270206-5@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270206T155600Z
+DTEND:20270206T162600Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270206-6@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270206T155900Z
+DTEND:20270206T162900Z
+SUMMARY:Eclipse solar anular
+DESCRIPTION:Anillo de fuego en Chile\, Argentina y el sur del Atlántico 
+ hasta África. Parcial en buena parte de Sudamérica y en Canarias\; en 
+ la Península apenas se asoma en el extremo sur\, con el Sol poniéndose
+ .\nCalendario completo: https://sherlock33000.github.io/eclipse-2027/cal
+ endario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270210-7@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Júpiter en oposición
+DESCRIPTION:En su mejor momento\, visible toda la noche a simple vista.\n
+ Calendario completo: https://sherlock33000.github.io/eclipse-2027/calend
+ ario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270219-8@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Marte en oposición
+DESCRIPTION:En su mejor momento\, visible toda la noche a simple vista.\n
+ Calendario completo: https://sherlock33000.github.io/eclipse-2027/calend
+ ario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270221-9@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270220T231200Z
+DTEND:20270220T234200Z
+SUMMARY:Eclipse lunar penumbral
+DESCRIPTION:La Luna se oscurece muy poco. Visible desde España.\nCalenda
+ rio completo: https://sherlock33000.github.io/eclipse-2027/calendario-20
+ 27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270221-10@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270220T232400Z
+DTEND:20270220T235400Z
+SUMMARY:Luna llena · Luna de Nieve
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270308-11@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270308T093000Z
+DTEND:20270308T100000Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270317-12@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Mercurio en máxima elongación
+DESCRIPTION:Buen momento para verlo al amanecer\, hacia el este.\nCalenda
+ rio completo: https://sherlock33000.github.io/eclipse-2027/calendario-20
+ 27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270320-13@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270320T202400Z
+DTEND:20270320T205400Z
+SUMMARY:Equinoccio de marzo
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270322-14@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270322T104400Z
+DTEND:20270322T111400Z
+SUMMARY:Luna llena · Luna de Gusano
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270407-15@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270406T235100Z
+DTEND:20270407T002100Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270421-16@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270420T222700Z
+DTEND:20270420T225700Z
+SUMMARY:Luna llena · Luna Rosa
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270422-17@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Lluvia de estrellas: Líridas
+DESCRIPTION:Noche del 22 al 23 de abril\; Luna muy brillante: condiciones
+  pobres.\nCalendario completo: https://sherlock33000.github.io/eclipse-2
+ 027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270506-18@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Lluvia de estrellas: Eta Acuáridas
+DESCRIPTION:Madrugada del 6 de mayo\; casi sin Luna: muy buenas condicion
+ es.\nCalendario completo: https://sherlock33000.github.io/eclipse-2027/c
+ alendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270506-19@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270506T105900Z
+DTEND:20270506T112900Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270507-20@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Venus y Saturno muy juntos
+DESCRIPTION:Al amanecer del 7 y 8 de mayo\, muy bajos al este: separados 
+ apenas 0\,6°.\nCalendario completo: https://sherlock33000.github.io/ecl
+ ipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270520-21@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270520T105900Z
+DTEND:20270520T112900Z
+SUMMARY:Luna llena · Luna de las Flores
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270528-22@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Mercurio en máxima elongación
+DESCRIPTION:Buen momento para verlo al atardecer\, hacia el oeste.\nCalen
+ dario completo: https://sherlock33000.github.io/eclipse-2027/calendario-
+ 2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270604-23@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270604T194000Z
+DTEND:20270604T201000Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270619-24@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270619T004500Z
+DTEND:20270619T011500Z
+SUMMARY:Luna llena · Luna de Fresa
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270621-25@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270621T141000Z
+DTEND:20270621T144000Z
+SUMMARY:Solsticio de junio
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270704-26@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270704T030200Z
+DTEND:20270704T033200Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270715-27@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Mercurio en máxima elongación
+DESCRIPTION:Buen momento para verlo al amanecer\, hacia el este.\nCalenda
+ rio completo: https://sherlock33000.github.io/eclipse-2027/calendario-20
+ 27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270718-28@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270718T154500Z
+DTEND:20270718T161500Z
+SUMMARY:Luna llena · Luna del Ciervo
+DESCRIPTION:La luna llena más lejana del año.\nCalendario completo: htt
+ ps://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270718-29@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270718T160200Z
+DTEND:20270718T163200Z
+SUMMARY:Eclipse lunar penumbral (mínimo)
+DESCRIPTION:La Luna apenas roza la penumbra: no se nota.\nCalendario comp
+ leto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270730-30@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Lluvia de estrellas: Delta Acuáridas del Sur
+DESCRIPTION:Noche del 30 al 31 de julio\; casi sin Luna: muy buenas condi
+ ciones.\nCalendario completo: https://sherlock33000.github.io/eclipse-20
+ 27/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270802-31@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270802T100500Z
+DTEND:20270802T103500Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270802-32@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270802T100600Z
+DTEND:20270802T103600Z
+SUMMARY:Eclipse solar total
+DESCRIPTION:Total en el sur de España\, Ceuta\, Melilla y el norte de Á
+ frica. Parcial en el resto de España (en Madrid\, cerca del 86 % del So
+ l).\nCalendario completo: https://sherlock33000.github.io/eclipse-2027/c
+ alendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270812-33@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Lluvia de estrellas: Perseidas
+DESCRIPTION:Noche del 12 al 13 de agosto\; la Luna molesta al principio: 
+ mejor cuando se haya puesto.\nCalendario completo: https://sherlock33000
+ .github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270817-34@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270817T071300Z
+DTEND:20270817T074300Z
+SUMMARY:Eclipse lunar penumbral
+DESCRIPTION:Visible desde América\, no desde España.\nCalendario comple
+ to: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270817-35@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270817T072900Z
+DTEND:20270817T075900Z
+SUMMARY:Luna llena · Luna del Esturión
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270831-36@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270831T174100Z
+DTEND:20270831T181100Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270916-37@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270915T230400Z
+DTEND:20270915T233400Z
+SUMMARY:Luna llena · Luna de la Cosecha
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270923-38@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270923T060100Z
+DTEND:20270923T063100Z
+SUMMARY:Equinoccio de septiembre
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270924-39@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Mercurio en máxima elongación
+DESCRIPTION:Buen momento para verlo al atardecer\, hacia el oeste.\nCalen
+ dario completo: https://sherlock33000.github.io/eclipse-2027/calendario-
+ 2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270928-40@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Neptuno en oposición
+DESCRIPTION:Visible toda la noche con telescopio.\nCalendario completo: h
+ ttps://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20270930-41@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20270930T023600Z
+DTEND:20270930T030600Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271015-42@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271015T134700Z
+DTEND:20271015T141700Z
+SUMMARY:Luna llena · Luna del Cazador
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271017-43@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Saturno en oposición
+DESCRIPTION:En su mejor momento\, visible toda la noche a simple vista.\n
+ Calendario completo: https://sherlock33000.github.io/eclipse-2027/calend
+ ario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271021-44@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Lluvia de estrellas: Oriónidas
+DESCRIPTION:Noche del 21 al 22 de octubre\; la Luna sale durante la noche
+  y molesta después.\nCalendario completo: https://sherlock33000.github.
+ io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271029-45@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271029T133700Z
+DTEND:20271029T140700Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271104-46@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Mercurio en máxima elongación
+DESCRIPTION:Buen momento para verlo al amanecer\, hacia el este.\nCalenda
+ rio completo: https://sherlock33000.github.io/eclipse-2027/calendario-20
+ 27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271114-47@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271114T032600Z
+DTEND:20271114T035600Z
+SUMMARY:Luna llena · Luna del Castor
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271117-48@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Lluvia de estrellas: Leónidas
+DESCRIPTION:Noche del 17 al 18 de noviembre\; Luna muy brillante: condici
+ ones pobres.\nCalendario completo: https://sherlock33000.github.io/eclip
+ se-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271124-49@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Venus roza a Marte
+DESCRIPTION:Las tardes del 24 y 25 de noviembre\, al anochecer hacia el o
+ este: a unos 0\,3°.\nCalendario completo: https://sherlock33000.github.
+ io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271128-50@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271128T032400Z
+DTEND:20271128T035400Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271130-51@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Urano en oposición
+DESCRIPTION:Visible toda la noche con prismáticos.\nCalendario completo:
+  https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271213-52@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271213T160900Z
+DTEND:20271213T163900Z
+SUMMARY:Luna llena · Luna Fría
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271214-53@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Lluvia de estrellas: Gemínidas
+DESCRIPTION:Noches del 13 al 15 de diciembre\; Luna muy brillante: condic
+ iones pobres.\nCalendario completo: https://sherlock33000.github.io/ecli
+ pse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271222-54@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Lluvia de estrellas: Úrsidas
+DESCRIPTION:Noche del 22 al 23 de diciembre\; casi sin Luna: muy buenas c
+ ondiciones.\nCalendario completo: https://sherlock33000.github.io/eclips
+ e-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271222-55@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271222T024200Z
+DTEND:20271222T031200Z
+SUMMARY:Solsticio de diciembre
+DESCRIPTION:Calendario completo: https://sherlock33000.github.io/eclipse-
+ 2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-20271227-56@eclipse-2027
+DTSTAMP:20261226T000000Z
+DTSTART:20271227T201200Z
+DTEND:20271227T204200Z
+SUMMARY:Luna nueva
+DESCRIPTION:Cielo oscuro: buen momento para las estrellas.\nCalendario co
+ mpleto: https://sherlock33000.github.io/eclipse-2027/calendario-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
